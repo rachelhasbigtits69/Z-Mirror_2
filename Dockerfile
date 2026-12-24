@@ -1,4 +1,4 @@
-FROM dawn001/z_mirror:latest
+FROM istareatotherscode2/zeeimage:generic
 
 WORKDIR /usr/src/app
 RUN chmod 777 /usr/src/app
